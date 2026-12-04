@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "scholar": {
   "url": "https://scholar.google.com/citations?user=dj7mFi8AAAAJ",
-  "citations": 7844,
-  "citations_recent": 7759,
+  "citations": 7898,
+  "citations_recent": 7814,
   "h_index": 29,
   "h_index_recent": 28,
   "i10_index": 60,
@@ -15,8 +15,8 @@
    "2022": 241,
    "2023": 290,
    "2024": 361,
-   "2025": 1447,
-   "2026": 5194
+   "2025": 1448,
+   "2026": 5246
   }
  },
  "researchgate": {
@@ -153,7 +153,7 @@
    "title": "Updated trends in the global prevalence and burden of mental disorders, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023",
    "authors": "DF Santomauro, PA Miller, J Shadid, SW Hanson, A Vo, DJ Roy, ...",
    "venue": "The Lancet 407 (10543), 2040-2064, 2026",
-   "cites": 208,
+   "cites": 211,
    "year": 2026,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:08ZZubdj9fEC"
   },
@@ -185,7 +185,7 @@
    "title": "Global, regional, and national burden of breast cancer among females, 1990–2023, with forecasts to 2050: a systematic analysis for the Global Burden of Disease Study 2023",
    "authors": "K Bhangdia, ML May, JM Kocarnik, N Pritchett, A Crist, L Penberthy, ...",
    "venue": "The Lancet Oncology 27 (3), 302-326, 2026",
-   "cites": 119,
+   "cites": 122,
    "year": 2026,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:738O_yMBCRsC"
   },
@@ -257,7 +257,7 @@
    "title": "Global, regional, and national burden of cardiovascular diseases and risk factors in 204 countries and territories, 1990-2023",
    "authors": "Global Burden of Cardiovascular Diseases and Risks 2023 Collaborators",
    "venue": "Journal of the American College of Cardiology 86 (22), 2167-2243, 2025",
-   "cites": 846,
+   "cites": 855,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:OU6Ihb5iCvQC"
   },
@@ -289,7 +289,7 @@
    "title": "Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational …",
    "authors": "SI Hay, KL Ong, DF Santomauro, MA Aalipour, H Aalruz, HS Ababneh, ...",
    "venue": "The Lancet 406 (10513), 1873-1922, 2025",
-   "cites": 534,
+   "cites": 543,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:1sJd4Hv_s6UC"
   },
@@ -305,7 +305,7 @@
    "title": "Citizens’ feedback on health service and the responses of health authorities of Bangladesh: An analysis of the Grievance Redress System",
    "authors": "MAS Khan, MTH Shawon, A Rabbani",
    "venue": "PLOS Digital Health 4 (7), e0000967, 2025",
-   "cites": 3,
+   "cites": 4,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:NhqRSupF_l8C"
   },
@@ -361,7 +361,7 @@
    "title": "Global, regional, and national prevalence of adult overweight and obesity, 1990–2021, with forecasts to 2050: a forecasting study for the Global Burden of Disease Study 2021",
    "authors": "M Ng, E Gakidou, J Lo, YH Abate, C Abbafati, N Abbas, M Abbasian, ...",
    "venue": "The Lancet 405 (10481), 813-838, 2025",
-   "cites": 1807,
+   "cites": 1814,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:f2IySw72cVMC"
   },
@@ -369,7 +369,7 @@
    "title": "Global, regional, and national prevalence of child and adolescent overweight and obesity, 1990–2021, with forecasts to 2050: a forecasting study for the Global Burden of …",
    "authors": "JA Kerr, GC Patton, KI Cini, YH Abate, N Abbas, AHA Abd Al Magied, ...",
    "venue": "The Lancet 405 (10481), 785-812, 2025",
-   "cites": 807,
+   "cites": 810,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:pyW8ca7W8N0C"
   },
@@ -401,7 +401,7 @@
    "title": "Global age-sex-specific all-cause mortality and life expectancy estimates for 204 countries and territories and 660 subnational locations, 1950–2023: a demographic analysis for …",
    "authors": "SI Hay, L Cegolon, GBD 2023 Demographics Collaborators",
    "venue": "The Lancet 406 (10513), 1731-1810, 2025",
-   "cites": 352,
+   "cites": 359,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:SP6oXDckpogC"
   },
@@ -409,7 +409,7 @@
    "title": "Global burden of 292 causes of death in 204 countries and territories and 660 subnational locations, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
    "authors": "J Sundström",
    "venue": "The Lancet 406 (10513), 1811-1872, 2025",
-   "cites": 957,
+   "cites": 967,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:CHSYGLWDkRkC"
   },
@@ -753,7 +753,7 @@
    "title": "Assessment of quality of life and its determinants in type-2 diabetes patients using the WHOQOL-BREF instrument in Bangladesh",
    "authors": "MF Amin, B Bhowmik, R Rouf, MI Khan, SA Tasnim, F Afsana, R Sharmin, ...",
    "venue": "BMC Endocrine Disorders 22 (1), 162, 2022",
-   "cites": 110,
+   "cites": 111,
    "year": 2022,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:hC7cP41nSMkC"
   },
@@ -897,7 +897,7 @@
    "title": "Clinical spectrum and predictors of severity of dengue among children in 2019 outbreak: a multicenter hospital-based study in Bangladesh",
    "authors": "MAS Khan, A Al Mosabbir, E Raheem, A Ahmed, RR Rouf, M Hasan, ...",
    "venue": "BMC pediatrics 21 (1), 478, 2021",
-   "cites": 105,
+   "cites": 106,
    "year": 2021,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:9ZlFYXVOiuMC"
   },
