@@ -89,7 +89,7 @@ window.PROFILE = {
     "Prime Minister Fellowship Award: academic fees and stipend for the Oxford DPhil (later cancelled due to political change)",
     "UGC Overseas PhD Scholarship: stipend for the Oxford DPhil",
     "Tropical Network Fund: academic fees for the Oxford DPhil",
-    "First position, MPhil in Preventive and Social Medicine (NIPSOM)",
+    "Nominated for the Prime Minister Gold Medal for achieving the highest marks in the Faculty of Preventive and Social Medicine, 2024 🥇",
     "Best Experiential Learning Project Award, Certificate Course in Population Health Informatics",
   ],
   conferences: [
