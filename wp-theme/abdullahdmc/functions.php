@@ -9,7 +9,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'AMK_VERSION', '2.0.9' );
+define( 'AMK_VERSION', '2.0.10' );
 
 require_once __DIR__ . '/inc/helpers.php';
 require_once __DIR__ . '/inc/components.php';
@@ -207,4 +207,14 @@ add_action( 'set_object_terms', 'amk_flush_caches' );
 function amk_flush_caches() {
 	delete_transient( 'amk_search_index' );
 	delete_transient( 'amk_series_ids' );
+}
+
+// Profile and research pages are built from these options, so when tools/setup_wp.py changes them,
+// purge the LiteSpeed page cache at once instead of waiting for someone to click Purge All.
+foreach ( array( 'amk_profile', 'amk_research' ) as $amk_opt ) {
+	add_action( "update_option_{$amk_opt}", 'amk_purge_page_cache' );
+	add_action( "add_option_{$amk_opt}", 'amk_purge_page_cache' );
+}
+function amk_purge_page_cache() {
+	do_action( 'litespeed_purge_all' );
 }
