@@ -2,7 +2,7 @@
 
   python tools/setup_wp.py
 
-1. Creates the Writing, Research, Biography and Consultation pages if they don't exist.
+1. Creates the Writing, Research, Biography and Enquiry pages if they don't exist.
 2. Once the "abdullahdmc" child theme is active: assigns the page templates, makes Home the front page
    and Writing the posts page, and loads profile/research data (docs/assets/profile.js, research.js)
    into the amk_profile / amk_research options the theme reads.
@@ -21,7 +21,7 @@ PAGES = {  # slug: (title, template)
     "research": ("Research", "templates/template-research.php"),
     "biography": ("Biography", "templates/template-biography.php"),
     "resources": ("Resources", "templates/template-resources.php"),
-    "consultation": ("Consultation", "templates/template-consultation.php"),
+    "enquiry": ("Enquiry", "templates/template-consultation.php"),
 }
 
 

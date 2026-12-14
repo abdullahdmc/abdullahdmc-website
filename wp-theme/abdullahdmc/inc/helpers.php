@@ -296,7 +296,7 @@ function amk_header( $active = '' ) {
 		'research'     => array( amk_page_url( 'research' ), 'Research' ),
 		'resources'    => array( amk_page_url( 'resources' ), 'Resources' ),
 		'biography'    => array( amk_page_url( 'biography' ), 'Biography' ),
-		'consultation' => array( amk_page_url( 'consultation' ), 'Consultation' ),
+		'enquiry'      => array( amk_page_url( 'enquiry' ), 'Enquiry' ),
 	);
 	?>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -330,7 +330,7 @@ function amk_footer() {
 		'Research'     => amk_page_url( 'research' ),
 		'Resources'    => amk_page_url( 'resources' ),
 		'Biography'    => amk_page_url( 'biography' ),
-		'Consultation' => amk_page_url( 'consultation' ),
+		'Enquiry'      => amk_page_url( 'enquiry' ),
 	);
 	?>
 </main>

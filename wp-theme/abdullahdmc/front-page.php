@@ -52,7 +52,7 @@ amk_header( 'home' );
 		<div class="hero-actions">
 			<a class="button gold" href="<?php echo esc_url( amk_writing_url() ); ?>" lang="bn">লেখাগুলো পড়ুন <?php echo $amk_arrow; // phpcs:ignore ?></a>
 			<a class="button outline" href="<?php echo esc_url( amk_page_url( 'research' ) ); ?>">Research &amp; publications</a>
-			<a class="consult" href="<?php echo esc_url( amk_page_url( 'consultation' ) ); ?>">Contact for consultation <?php echo $amk_arrow; // phpcs:ignore ?></a>
+			<a class="consult" href="<?php echo esc_url( amk_page_url( 'enquiry' ) ); ?>">Send an enquiry <?php echo $amk_arrow; // phpcs:ignore ?></a>
 		</div>
 	</div></div>
 </section>
@@ -151,7 +151,7 @@ amk_header( 'home' );
 			<article><span class="publication-number"><?php echo esc_html( str_pad( $amk_i + 1, 2, '0', STR_PAD_LEFT ) ); ?></span><h3><a href="<?php echo esc_url( $amk_pub['link'] ?? '' ); ?>"><?php echo esc_html( $amk_pub['title'] ?? '' ); ?></a></h3><p><?php echo esc_html( $amk_pub['venue'] ?? '' ); ?></p><time><?php echo esc_html( $amk_pub['year'] ?? '' ); ?></time><a class="circle-link" href="<?php echo esc_url( $amk_pub['link'] ?? '' ); ?>" aria-label="<?php echo esc_attr( 'Read publication: ' . ( $amk_pub['title'] ?? '' ) ); ?>"><?php echo $amk_arrow; // phpcs:ignore ?></a></article>
 		<?php endforeach; ?>
 	</div>
-	<div class="affiliations"><span>University of Oxford</span><span>MORU · SEACTN</span><span>MoHFW Bangladesh</span><span>Pi Research Development Center</span></div>
+	<div class="affiliations"><span>University of Oxford</span><span>MORU · SEACTN</span><span>MoHFW Bangladesh</span></div>
 </section>
 <?php endif; ?>
 

@@ -9,7 +9,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'AMK_VERSION', '2.0.10' );
+define( 'AMK_VERSION', '2.0.12' );
 
 require_once __DIR__ . '/inc/helpers.php';
 require_once __DIR__ . '/inc/components.php';
@@ -218,3 +218,11 @@ foreach ( array( 'amk_profile', 'amk_research' ) as $amk_opt ) {
 function amk_purge_page_cache() {
 	do_action( 'litespeed_purge_all' );
 }
+
+// The Consultation page became Enquiry (slug "enquiry"); send the old address there.
+add_action( 'template_redirect', function () {
+	if ( is_404() && 'consultation' === trim( (string) wp_parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), '/' ) ) { // phpcs:ignore WordPress.Security.ValidatedSanitizedInput
+		wp_safe_redirect( amk_page_url( 'enquiry' ), 301 );
+		exit;
+	}
+} );

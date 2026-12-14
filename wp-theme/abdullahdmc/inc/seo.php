@@ -48,8 +48,8 @@ function amk_page_seo() {
 			'Websites and tools by Dr. ' . AMK_NAME . ' for doctors, researchers and students, including quick-reference summaries of clinical guidelines.',
 		),
 		'templates/template-consultation.php' => array(
-			'Health Research Consultation: Proposals, Data Analysis & Manuscripts · Dr. ' . AMK_NAME,
-			'Independent consultation on health research proposal development, statistical data analysis (R, Stata, SPSS, Python), manuscript writing and review. Email for fee details.',
+			'Health Research Enquiries · Dr. ' . AMK_NAME,
+			'Enquiries about health research, study design, data analysis and publication: email Dr. ' . AMK_NAME . '.',
 		),
 	);
 	return $pages[ $template ] ?? null;
