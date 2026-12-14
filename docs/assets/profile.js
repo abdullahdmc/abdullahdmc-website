@@ -60,13 +60,12 @@ window.PROFILE = {
     ],
     research: [
       ["Doctoral researcher", "University of Oxford & MORU", "2025 – present"],
-      ["Research consultant", "Pi Research Development Center", "2017 – 2026"],
       ["Advisory board member", "Public Health Professional Development Society", "2020 – present"],
       ["Research assistant (volunteer)", "Biomedical Research Foundation", "2017 – 2021"],
       ["Research medical officer", "The Liver Center", "2011 – 2014"],
     ],
     analysis: [
-      ["Health data analyst (consultant)", "Pi Research Development Center", "2017 – 2026", ">250 projects: cross-sectional, case-control, cohort, qualitative, clinical trials and meta-analysis"],
+      ["Health research and data analysis (consultant)", "Pi Research Development Center", "2017 – 2021", ">250 projects: cross-sectional, case-control, cohort, qualitative, clinical trials and meta-analysis"],
       ["Consultant, health data analysis", "Individual clients", "Since 2022", "~50 projects"],
       ["Co-investigator", "Public Health Professional Development Society", "Since 2020", "~20 projects"],
       ["Co-investigator", "Other research groups", "Since 2021", "5 projects"],
