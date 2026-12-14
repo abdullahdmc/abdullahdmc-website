@@ -84,6 +84,7 @@ window.PROFILE = {
     ],
   },
   awards: [
+    "Young Research Awardee Presenter, Joint International Tropical Medicine Meeting (JITMM), Bangkok, 2026",
     "Prime Minister Fellowship Award: academic fees and stipend for the Oxford DPhil (later cancelled due to political change)",
     "UGC Overseas PhD Scholarship: stipend for the Oxford DPhil",
     "Tropical Network Fund: academic fees for the Oxford DPhil",
@@ -91,6 +92,7 @@ window.PROFILE = {
     "Best Experiential Learning Project Award, Certificate Course in Population Health Informatics",
   ],
   conferences: [
+    ["Joint International Tropical Medicine Meeting (JITMM), Young Research Awardee presenter", "Mahidol University, Bangkok, Thailand", "2026"],
     ["CSID Net Regional Convening", "CSID Net & icddr,b, Dhaka", "2026"],
     ["Oxford Tropical Network Conference", "University of Oxford, Mombasa, Kenya", "2025"],
     ["Seventh International Hepatology Conference (invited)", "Hepatology Society, Dhaka", "2022"],
