@@ -1,22 +1,24 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-17",
  "scholar": {
   "url": "https://scholar.google.com/citations?user=dj7mFi8AAAAJ",
-  "citations": 7898,
-  "citations_recent": 7814,
+  "citations": 8260,
+  "citations_recent": 8175,
+  "citations_gbd": 6304,
+  "citations_own": 1956,
   "h_index": 29,
-  "h_index_recent": 28,
-  "i10_index": 60,
-  "i10_index_recent": 60,
+  "h_index_recent": 29,
+  "i10_index": 61,
+  "i10_index_recent": 61,
   "since": 2021,
   "per_year": {
    "2020": 31,
    "2021": 106,
    "2022": 241,
-   "2023": 290,
+   "2023": 294,
    "2024": 361,
-   "2025": 1448,
-   "2026": 5246
+   "2025": 1417,
+   "2026": 5621
   }
  },
  "researchgate": {
@@ -29,6 +31,14 @@
   "h_index": null
  },
  "papers": [
+  {
+   "title": "Awareness of health care waste management among primary health care workers in South-Eastern Bangladesh",
+   "authors": "A Rahman, MFK Rozars, N Ahmed, N Nahar, ME Hossan, R Das, ...",
+   "venue": "Scientific Reports 16 (1), 41662, 2026",
+   "cites": 0,
+   "year": 2026,
+   "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:N5tVd3kTz84C"
+  },
   {
    "title": "Willingness‐to‐Pay for Health Insurance in South Asia: A Systematic Review and Meta‐Analysis",
    "authors": "MFA Fidah, SS Efa, MR Islam, MAS Khan",
@@ -49,9 +59,17 @@
    "title": "Global, regional and national burden of cervical cancer in 1990–2023 with forecasts to 2050: a Global Burden of Disease study",
    "authors": "",
    "venue": "Nature Medicine, 1-23, 2026",
-   "cites": 0,
+   "cites": 1,
    "year": 2026,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:JoZmwDi-zQgC"
+  },
+  {
+   "title": "Reliability and Factor Structure of the Bangla Perceived Stress Scale among Infertile Women in Bangladesh",
+   "authors": "IT Prianka, MAS Khan",
+   "venue": "IAHS Medical Journal 9 (1), 102-106, 2026",
+   "cites": 0,
+   "year": 2026,
+   "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:VL0QpB8kHFEC"
   },
   {
    "title": "Adolescent health across Asia Pacific, 2000–23: a systematic analysis for the Global Burden of Disease Study 2023",
@@ -73,7 +91,7 @@
    "title": "Global burden of elevated LDL-C: findings from the Global Burden of Disease Study 2023",
    "authors": "GBD 2023 LDL Cholesterol Collaborators, C Razo, NK DeCleene, ...",
    "venue": "Jama 336 (8), 673-698, 2026",
-   "cites": 13,
+   "cites": 15,
    "year": 2026,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:fQNAKQ3IYiAC"
   },
@@ -81,7 +99,7 @@
    "title": "Global, regional, and national burden of HIV/AIDS, 1990–2023, with the estimated burden attributable to intimate partner violence and forecasted impacts of funding cuts through …",
    "authors": "A Carter, M Zhang, BG Trejo, M Verma, ED Brewer, D Lasher, J He, ...",
    "venue": "The lancet HIV, 2026",
-   "cites": 3,
+   "cites": 5,
    "year": 2026,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:V3AGJWp-ZtQC"
   },
@@ -113,7 +131,7 @@
    "title": "Global, regional, and national burden of road injuries 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023",
    "authors": "SCC Van Der Lubbe, ME Moberg, D Aluquin, Y Zhou, H Lenox, H Aalruz, ...",
    "venue": "The Lancet Public Health, 2026",
-   "cites": 17,
+   "cites": 20,
    "year": 2026,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:5Ul4iDaHHb8C"
   },
@@ -129,7 +147,7 @@
    "title": "Global, regional, and national burden of tuberculosis and multidrug-resistant tuberculosis by HIV status, 1990–2023: a systematic analysis for the Global Burden of Disease …",
    "authors": "JR Ledesma, M Zhang, MF Liew, RMV Dominguez, SML Whikehart, ...",
    "venue": "The Lancet infectious diseases, 2026",
-   "cites": 14,
+   "cites": 16,
    "year": 2026,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:LPZeul_q3PIC"
   },
@@ -153,7 +171,7 @@
    "title": "Updated trends in the global prevalence and burden of mental disorders, 1990–2023: a systematic analysis for the Global Burden of Disease Study 2023",
    "authors": "DF Santomauro, PA Miller, J Shadid, SW Hanson, A Vo, DJ Roy, ...",
    "venue": "The Lancet 407 (10543), 2040-2064, 2026",
-   "cites": 211,
+   "cites": 244,
    "year": 2026,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:08ZZubdj9fEC"
   },
@@ -230,6 +248,14 @@
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:xtRiw3GOFMkC"
   },
   {
+   "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023",
+   "authors": "GBD 2023 Dengue Collaborators",
+   "venue": "The Lancet. Infectious diseases, S1473-3099 (26) 00528-1, 2026",
+   "cites": 2,
+   "year": 2026,
+   "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:ye4kPcJQO24C"
+  },
+  {
    "title": "Factors associated with initiation of TB preventive therapy.",
    "authors": "S Akter, MAS Khan, SM Bin Zahur, D Jahan, S Ahmed, M Roman, ...",
    "venue": "The International Journal of Tuberculosis and Lung Disease: the Official …, 2026",
@@ -257,7 +283,7 @@
    "title": "Global, regional, and national burden of cardiovascular diseases and risk factors in 204 countries and territories, 1990-2023",
    "authors": "Global Burden of Cardiovascular Diseases and Risks 2023 Collaborators",
    "venue": "Journal of the American College of Cardiology 86 (22), 2167-2243, 2025",
-   "cites": 855,
+   "cites": 909,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:OU6Ihb5iCvQC"
   },
@@ -289,7 +315,7 @@
    "title": "Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational …",
    "authors": "SI Hay, KL Ong, DF Santomauro, MA Aalipour, H Aalruz, HS Ababneh, ...",
    "venue": "The Lancet 406 (10513), 1873-1922, 2025",
-   "cites": 543,
+   "cites": 580,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:1sJd4Hv_s6UC"
   },
@@ -321,7 +347,7 @@
    "title": "Global, regional, and national trends in routine childhood vaccination coverage from 1980 to 2023 with forecasts to 2030: a systematic analysis for the Global Burden of Disease …",
    "authors": "E Haeuser, S Byrne, J Nguyen, C Raggi, SA McLaughlin, C Bisignano, ...",
    "venue": "The Lancet 406 (10500), 235-260, 2025",
-   "cites": 235,
+   "cites": 248,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:EUQCXRtRnyEC"
   },
@@ -337,7 +363,7 @@
    "title": "Awareness about cervical cancer and its socio-economic determinants among adults in Bangladesh: Results from a nationwide cross-sectional study",
    "authors": "T Islam, MAS Khan, MDH Hawlader, NES Meem, FN Eva, UK Monisha, ...",
    "venue": "Plos one 20 (6), e0325712, 2025",
-   "cites": 6,
+   "cites": 7,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:bFI3QPDXJZMC"
   },
@@ -353,7 +379,7 @@
    "title": "Global, Regional, and National Burden of Breast Cancer Among Females, 1990–2023, With Forecasts to 2050: A Systematic Analysis for the Global Burden of Disease Study 2023",
    "authors": "GBD Collaborators",
    "venue": "With Forecasts to 2050, 2025",
-   "cites": 1,
+   "cites": 18,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:uWQEDVKXjbEC"
   },
@@ -361,7 +387,7 @@
    "title": "Global, regional, and national prevalence of adult overweight and obesity, 1990–2021, with forecasts to 2050: a forecasting study for the Global Burden of Disease Study 2021",
    "authors": "M Ng, E Gakidou, J Lo, YH Abate, C Abbafati, N Abbas, M Abbasian, ...",
    "venue": "The Lancet 405 (10481), 813-838, 2025",
-   "cites": 1814,
+   "cites": 1884,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:f2IySw72cVMC"
   },
@@ -369,7 +395,7 @@
    "title": "Global, regional, and national prevalence of child and adolescent overweight and obesity, 1990–2021, with forecasts to 2050: a forecasting study for the Global Burden of …",
    "authors": "JA Kerr, GC Patton, KI Cini, YH Abate, N Abbas, AHA Abd Al Magied, ...",
    "venue": "The Lancet 405 (10481), 785-812, 2025",
-   "cites": 810,
+   "cites": 837,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:pyW8ca7W8N0C"
   },
@@ -385,7 +411,7 @@
    "title": "Factors associated with road traffic injury in a high-risk zone of Bangladesh: a mixed-method study",
    "authors": "MFK Rozars, N Ahmed, N Sultana, ASM Ishtiak, MT Alam, ME Hossan, ...",
    "venue": "Injury prevention 31 (1), 32-39, 2025",
-   "cites": 10,
+   "cites": 11,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:ZHo1McVdvXMC"
   },
@@ -401,7 +427,7 @@
    "title": "Global age-sex-specific all-cause mortality and life expectancy estimates for 204 countries and territories and 660 subnational locations, 1950–2023: a demographic analysis for …",
    "authors": "SI Hay, L Cegolon, GBD 2023 Demographics Collaborators",
    "venue": "The Lancet 406 (10513), 1731-1810, 2025",
-   "cites": 359,
+   "cites": 368,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:SP6oXDckpogC"
   },
@@ -409,7 +435,7 @@
    "title": "Global burden of 292 causes of death in 204 countries and territories and 660 subnational locations, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
    "authors": "J Sundström",
    "venue": "The Lancet 406 (10513), 1811-1872, 2025",
-   "cites": 967,
+   "cites": 1033,
    "year": 2025,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:CHSYGLWDkRkC"
   },
@@ -417,7 +443,7 @@
    "title": "Health-care-seeking behaviour in patients with hypertension: experience from a dedicated hypertension centre in Bangladesh",
    "authors": "MJ Hasan, MZ Hossain, MA Hossain, K Dalal, MA Baset, P Sutradhar, ...",
    "venue": "Blood Pressure 33 (1), 2339434, 2024",
-   "cites": 13,
+   "cites": 14,
    "year": 2024,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:35N4QoGY0k4C"
   },
@@ -441,7 +467,7 @@
    "title": "Factors associated with in-hospital mortality of newborns admitted to a special care newborn unit of a tertiary care hospital in southern Bangladesh: a retrospective cohort study",
    "authors": "MG Abbas, A Haque, MAS Khan, MZ Alam, U Thamima, ...",
    "venue": "BMJ open 14 (12), e086847, 2024",
-   "cites": 5,
+   "cites": 6,
    "year": 2024,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:yD5IFk8b50cC"
   },
@@ -457,7 +483,7 @@
    "title": "Acceptance of Human Papillomavirus (HPV) vaccine among the parents of eligible daughters (9–15 years) in Bangladesh: A nationwide study using Health Belief Model",
    "authors": "MDH Hawlader, FN Eva, MAS Khan, T Islam, UK Monisha, I Chowdhury, ...",
    "venue": "Plos one 19 (11), e0310779, 2024",
-   "cites": 19,
+   "cites": 20,
    "year": 2024,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:4OULZ7Gr8RgC"
   },
@@ -481,7 +507,7 @@
    "title": "Self-perceived halitosis and associated factors among university students in Dhaka, Bangladesh",
    "authors": "A Dey, MAS Khan, FN Eva, T Islam, MDH Hawlader",
    "venue": "BMC Oral Health 24 (1), 909, 2024",
-   "cites": 28,
+   "cites": 29,
    "year": 2024,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:HoB7MX3m0LUC"
   },
@@ -521,7 +547,7 @@
    "title": "Rabies encephalitis following Post Exposure prophylaxis (PEP) is becoming an evolving problem in Bangladesh",
    "authors": "S Paul, M Khanam, MAS Khan, S Khan, MZ Ahmed, H Moontaha, ...",
    "venue": "The Microbe 3, 100094, 2024",
-   "cites": 3,
+   "cites": 4,
    "year": 2024,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:2P1L_qKh6hAC"
   },
@@ -665,7 +691,7 @@
    "title": "Human monkeypox and preparedness of Bangladesh: A knowledge and attitude assessment study among medical doctors",
    "authors": "M Hasan, MA Hossain, S Chowdhury, P Das, I Jahan, MF Rahman, ...",
    "venue": "Journal of infection and public health 16 (1), 90-95, 2023",
-   "cites": 70,
+   "cites": 71,
    "year": 2023,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:iH-uZ7U-co4C"
   },
@@ -681,7 +707,7 @@
    "title": "Spatial association of Aedes aegypti with dengue fever hotspots in an endemic region",
    "authors": "M Sharif, MAS Khan, MJ Hasan, T Naher, S Rudra, J Fardous, D Gozal, ...",
    "venue": "Heliyon 8 (11), 2022",
-   "cites": 19,
+   "cites": 20,
    "year": 2022,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:r0BpntZqJG4C"
   },
@@ -689,7 +715,7 @@
    "title": "Knowledge, practice and associated factors of breast self-examination among female university students of Bangladesh",
    "authors": "ASM Ishtiak, N Ahmed, F Gaffar, MAS Khan, F Yasmeen",
    "venue": "Heliyon 8 (11), 2022",
-   "cites": 32,
+   "cites": 33,
    "year": 2022,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:j3f4tGmQtD8C"
   },
@@ -705,7 +731,7 @@
    "title": "Thwarted belongingness, perceived burdensomeness, and acquired capability for suicide among university students of Bangladesh: Scales validation and status assessment",
    "authors": "SMY Arafat, F Hussain, MS Zaman, T Tabassum, MK Islam, FR Shormi, ...",
    "venue": "Frontiers in psychiatry 13, 1025976, 2022",
-   "cites": 20,
+   "cites": 21,
    "year": 2022,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:e5wmG9Sq2KIC"
   },
@@ -753,7 +779,7 @@
    "title": "Assessment of quality of life and its determinants in type-2 diabetes patients using the WHOQOL-BREF instrument in Bangladesh",
    "authors": "MF Amin, B Bhowmik, R Rouf, MI Khan, SA Tasnim, F Afsana, R Sharmin, ...",
    "venue": "BMC Endocrine Disorders 22 (1), 162, 2022",
-   "cites": 111,
+   "cites": 114,
    "year": 2022,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:hC7cP41nSMkC"
   },
@@ -811,7 +837,7 @@
    "venue": "Tropical medicine and health 50 (1), 9, 2022",
    "cites": 17,
    "year": 2022,
-   "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:QIV2ME_5wuYC"
+   "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:QIV2ME_5wuYC"
   },
   {
    "title": "Psychometric properties of the Bangla brief suicide cognitions scale among university level students",
@@ -819,15 +845,15 @@
    "venue": "Mental Illness 2022 (1), 2327630, 2022",
    "cites": 7,
    "year": 2022,
-   "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:4JMBOYKVnBMC"
+   "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:4JMBOYKVnBMC"
   },
   {
    "title": "A Community‐Based Cross‐Sectional Study About the Knowledge, Attitude, and Practices of Food Safety Measures Among Rural Households in Bangladesh",
    "authors": "M Rokshana Rabeya, M Hasan Bin Zihad, M Anis Fakir, M Sabina Khatun, ...",
    "venue": "Journal of Nutrition and Metabolism 2022 (1), 7814370, 2022",
-   "cites": 16,
+   "cites": 18,
    "year": 2022,
-   "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:TQgYirikUcIC"
+   "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:TQgYirikUcIC"
   },
   {
    "title": "COVID-19 vaccine acceptance in South Asia: a multi-country study",
@@ -897,7 +923,7 @@
    "title": "Clinical spectrum and predictors of severity of dengue among children in 2019 outbreak: a multicenter hospital-based study in Bangladesh",
    "authors": "MAS Khan, A Al Mosabbir, E Raheem, A Ahmed, RR Rouf, M Hasan, ...",
    "venue": "BMC pediatrics 21 (1), 478, 2021",
-   "cites": 106,
+   "cites": 110,
    "year": 2021,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:9ZlFYXVOiuMC"
   },
@@ -905,7 +931,7 @@
    "title": "Comparison of clinical manifestation of dengue fever in Bangladesh: an observation over a decade",
    "authors": "MJ Hasan, T Tabassum, M Sharif, MAS Khan, AR Bipasha, A Basher, ...",
    "venue": "BMC infectious diseases 21 (1), 1113, 2021",
-   "cites": 92,
+   "cites": 93,
    "year": 2021,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:qxL8FJ1GzNcC"
   },
@@ -945,7 +971,7 @@
    "title": "Clinico-epidemiologic characteristics of the 2019 dengue outbreak in Bangladesh",
    "authors": "MJ Hasan, T Tabassum, M Sharif, MAS Khan, AR Bipasha, A Basher, ...",
    "venue": "Transactions of the Royal Society of Tropical Medicine and Hygiene 115 (7 …, 2021",
-   "cites": 52,
+   "cites": 53,
    "year": 2021,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:WF5omc3nYNoC"
   },
@@ -969,7 +995,7 @@
    "title": "Association of hyperlipidemia with breast cancer in Bangladeshi women",
    "authors": "FA Chowdhury, MF Islam, MT Prova, M Khatun, I Sharmin, KM Islam, ...",
    "venue": "Lipids in health and disease 20 (1), 52, 2021",
-   "cites": 37,
+   "cites": 38,
    "year": 2021,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:8k81kl-MbHgC"
   },
@@ -985,7 +1011,7 @@
    "title": "Healthcare workers' knowledge, attitude, and practice regarding personal protective equipment for the prevention of COVID-19",
    "authors": "MA Hossain, MUB Rashid, MAS Khan, S Sayeed, MA Kader, ...",
    "venue": "Journal of multidisciplinary healthcare, 229-238, 2021",
-   "cites": 142,
+   "cites": 143,
    "year": 2021,
    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dj7mFi8AAAAJ&cstart=100&pagesize=100&sortby=pubdate&citation_for_view=dj7mFi8AAAAJ:UebtZRa9Y70C"
   },

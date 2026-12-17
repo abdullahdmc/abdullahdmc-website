@@ -2,6 +2,7 @@ Google Scholar records NOT shown on the website, and why.
 To hide a paper, add its exact title to tools/publications_exclude.json; to mark a book chapter, add it to tools/publication_types.json.
 
 correction                 | 2022 | Tropical medicine and health 50, 10, 202 | Correction to: Chikungunya outbreak in Bangladesh (2017): sociodemographic and clinical characteristics of patients from three hotspots
+duplicate record           | 2026 | The Lancet. Infectious diseases, S1473-3 | Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023
 duplicate record           | 2026 | Available at SSRN 7549166, 2026          | Global, Regional, And National Dengue Burden, 1990-2023: A Systematic Analysis from The Global Burden Of Disease Study 2023
 duplicate record           | 2023 | AIDS, 2023                               | Global, Regional, and National Burden of Tuberculosis and Multidrug-Resistant Tuberculosis in the Context of HIV/AIDS, 1990–2023: A Systematic Analysis for the Global Burden of …
 duplicate record           | 2025 | With Forecasts to 2050, 2025             | Global, Regional, and National Burden of Breast Cancer Among Females, 1990–2023, With Forecasts to 2050: A Systematic Analysis for the Global Burden of Disease Study 2023

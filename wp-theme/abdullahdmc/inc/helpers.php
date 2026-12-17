@@ -364,3 +364,27 @@ function amk_newsletter() {
 	</div>
 	<?php
 }
+
+/**
+ * Citation split bar: the author's own studies vs Global Burden of Disease collaborator papers.
+ * Shows nothing until the Scholar data carries citations_gbd (tools/update_metrics.py).
+ */
+function amk_cite_split( $scholar ) {
+	if ( ! isset( $scholar['citations_gbd'], $scholar['citations_own'] ) ) {
+		return;
+	}
+	$own   = (int) $scholar['citations_own'];
+	$gbd   = (int) $scholar['citations_gbd'];
+	$total = $own + $gbd;
+	if ( $total <= 0 ) {
+		return;
+	}
+	$pct   = round( $own / $total * 100, 1 );
+	$label = sprintf( 'Citations: %s from own studies, %s from Global Burden of Disease collaborations', number_format( $own ), number_format( $gbd ) );
+	?>
+	<div class="cite-split">
+		<div class="cite-bar" role="img" aria-label="<?php echo esc_attr( $label ); ?>"><span style="width:<?php echo esc_attr( $pct ); ?>%"></span></div>
+		<p><span class="cite-own"><b><?php echo esc_html( number_format( $own ) ); ?></b> own studies</span><span class="cite-gbd"><b><?php echo esc_html( number_format( $gbd ) ); ?></b> GBD collaborations</span></p>
+	</div>
+	<?php
+}

@@ -29,6 +29,7 @@ amk_header( 'research' );
 		<div><strong><?php echo esc_html( $amk_scholar['h_index'] ?? '' ); ?></strong><span>h-index</span></div>
 		<div><strong><?php echo esc_html( $amk_scholar['i10_index'] ?? '' ); ?></strong><span>i10-index</span></div>
 	</div>
+	<?php amk_cite_split( $amk_scholar ); ?>
 	<?php if ( ! empty( $amk_r['updated'] ) ) : ?><p class="metrics-note">Google Scholar · Updated <?php echo esc_html( wp_date( 'j F Y', strtotime( $amk_r['updated'] . ' 12:00:00' ) ) ); ?></p><?php endif; ?>
 	<?php endif; ?>
 	<?php amk_profile_links( $amk_p['links']['research'] ?? array() ); ?>

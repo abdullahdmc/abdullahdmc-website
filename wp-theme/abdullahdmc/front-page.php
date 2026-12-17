@@ -94,6 +94,7 @@ amk_header( 'home' );
 				</figure>
 				<?php endif; ?>
 			</div>
+			<?php amk_cite_split( $amk_scholar ); ?>
 			<div class="scholar-links"><a href="<?php echo esc_url( $amk_scholar['url'] ); ?>">Google Scholar <?php echo $amk_arrow; // phpcs:ignore ?></a><?php if ( ! empty( $amk_r['researchgate']['url'] ) ) : ?><a href="<?php echo esc_url( $amk_r['researchgate']['url'] ); ?>">ResearchGate <?php echo $amk_arrow; // phpcs:ignore ?></a><?php endif; ?></div>
 		</div>
 		<?php endif; ?>

@@ -15,6 +15,8 @@ from pathlib import Path
 SCHOLAR_USER = "dj7mFi8AAAAJ"
 HERE = Path(__file__).parent
 OUT = HERE.parent / "docs" / "assets" / "metrics.json"
+GBD = re.compile(r"global burden|burden of disease|\bGBD\b|1990[–-]20\d\d|global, regional|204 countries|risk-attributable"
+                 r"|burden of \d+ diseases|all-cause mortality", re.I)
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
 
 
@@ -59,12 +61,15 @@ def main():
     years = re.findall(r'gsc_g_t"[^>]*>(\d+)', first)
     counts = re.findall(r'gsc_g_al">(\d+)', first)
     since = re.search(r"Since (\d{4})", first)
+    # Citations from Global Burden of Disease collaborator papers, shown apart from the author's own studies.
+    gbd = sum(p["cites"] for p in papers if GBD.search(p["title"]))
     rg_file = HERE / "researchgate.json"
     data = {
         "updated": date.today().isoformat(),
         "scholar": {
             "url": f"https://scholar.google.com/citations?user={SCHOLAR_USER}",
             "citations": std[0], "citations_recent": std[1],
+            "citations_gbd": gbd, "citations_own": std[0] - gbd,
             "h_index": std[2], "h_index_recent": std[3],
             "i10_index": std[4], "i10_index_recent": std[5],
             "since": int(since.group(1)) if since else None,
@@ -74,7 +79,7 @@ def main():
         "papers": papers,
     }
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"Scholar: {std[0]} citations, h={std[2]}, i10={std[4]}, {len(papers)} papers -> {OUT}")
+    print(f"Scholar: {std[0]} citations ({std[0] - gbd} own, {gbd} GBD), h={std[2]}, i10={std[4]}, {len(papers)} papers -> {OUT}")
 
 
 if __name__ == "__main__":
